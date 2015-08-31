@@ -1,6 +1,7 @@
-Welcome to the photoDestaque wiki!
+#Welcome to the photoDestaque wiki!#
 
-*Photo gallery
-*Bootstrap 3.x
-*JQuery
-*CSS3
+
+*Photo gallery*
+*Bootstrap 3.x*
+*JQuery*
+*CSS3*
